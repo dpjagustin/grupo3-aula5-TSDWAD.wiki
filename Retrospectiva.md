@@ -1,0 +1,1 @@
+Aqui escribiremos la retrospectiva o pondremos un link a alguna herramienta de retro
