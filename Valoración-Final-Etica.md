@@ -1,4 +1,6 @@
-# Caso Práctico: El Sr. Julián Almada, es dueño de una “Veterinaria y peluquería canina” en Córdoba y contrata los servicios de un programador web, para que cree una página web con el fin de promocionar su negocio.
+# Caso Práctico:
+
+ El Sr. Julián Almada, es dueño de una “Veterinaria y peluquería canina” en Córdoba y contrata los servicios de un programador web, para que cree una página web con el fin de promocionar su negocio.
 
 En la misma le pidió al programador que subiera algunas fotos de algunas mascotas que habían sido atendidas en su veterinaria o en la peluquería canina. Para ello  le dio al programador las fichas de las mascotas , donde estaba la foto de algunos de ellos y  los datos de sus dueños.
 
