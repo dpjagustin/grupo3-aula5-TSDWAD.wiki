@@ -21,10 +21,11 @@ La ley de protección de datos personales, la 25326, decreto reglamentario  1558
 ## 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
 Podría pedirle la supresión de dichos datos al dueño de la veterinaria, tienen 5 días hábiles para realizar la supresión, actualización o rectificación. Vencido el plazo, se puede:
 Denunciarlo ante la Dirección Nacional de Protección de Datos Personales de la Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data.
+En el caso de Córdoba, el Ministerio Público Fiscal tiene una oficina exclusiva para CiberDelitos.
 
 
 
 ## 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
-La principal responsabilidad es del dueño de la veterinaria porque le dio datos sensibles de sus clientes al programador web sin consentimiento de aquellos.  Y también hay algo de responsabilidad del programador web por no pedirle mayor precisión al dueño de la veterinaria, y usar datos sensibles para la creación de la página suponiendo solamente.
+La principal responsabilidad es del dueño de la veterinaria porque le dio datos sensibles de sus clientes al programador web sin consentimiento de aquellos.  Y también hay algo de responsabilidad del programador web por no pedirle mayor precisión al dueño de la veterinaria, y usar datos sensibles para la creación de la página suponiendo solamente. Se exponen a posibles sanciones de artículo 31 y 32 de ley 25326.
 
 
