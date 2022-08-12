@@ -17,8 +17,11 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 Sí, se vulneró la ley de protección de datos personales.
 
 ## 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿Qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
-La ley de protección de datos personales, la 25326.
+La ley de protección de datos personales, la 25326, decreto reglamentario  1558/2001.
 ## 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿Dónde podrías denunciarlos y por qué?
+Podría pedirle la supresión de dichos datos al dueño de la veterinaria, tienen 5 días hábiles para realizar la supresión, actualización o rectificación. Vencido el plazo, se puede:
+Denunciarlo ante la Dirección Nacional de Protección de Datos Personales de la Agencia de Acceso a la Información Pública o realizar una presentación judicial, acción de Habeas Data.
+
 
 
 ## 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
