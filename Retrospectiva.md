@@ -1,1 +1,1 @@
-Aqui escribiremos la retrospectiva o pondremos un link a alguna herramienta de retro
+El link a la Reunión de retrospectiva es el siguiente: https://ideaboardz.com/for/Retrospectiva%20Grupo%205%20TSDWAD/4599575.
